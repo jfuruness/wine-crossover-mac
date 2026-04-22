@@ -1,0 +1,2 @@
+# The tarball is attached to releases, not committed to git.
+*.tar.xz
